@@ -1,4 +1,4 @@
-cd "C:/AI/Video maker" && cat << 'EOF' > README.md
+
 # Local Motion Transfer (Pose & Wan 2.2 I2V)
 
 An auto-tuned, local-first Python pipeline for full-body motion transfer and long-form Image-to-Video (I2V) generation on consumer GPUs (optimized for 8 GB+ VRAM).
