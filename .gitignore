@@ -1,0 +1,35 @@
+# AI Models & Large Weights (blocked by GitHub's 100 MB limit)
+models/
+*.gguf
+*.safetensors
+*.pth
+*.bin
+*.ckpt
+*.onnx
+
+# User Media & Generated Outputs
+input/
+ref/
+refs/
+output/
+_parts/
+_tmp_frames/
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

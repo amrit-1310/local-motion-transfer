@@ -1,0 +1,15 @@
+torch
+diffusers
+transformers
+accelerate
+peft
+safetensors
+gguf>=0.10.0
+ftfy
+huggingface_hub
+controlnet_aux
+opencv-python
+imageio[ffmpeg]
+pillow
+numpy
+tqdm
